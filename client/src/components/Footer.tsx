@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — Footer Component
+ * UK Shot Blasting Services — Footer Component
  * Design: Dark Authority with Warm Accents
  * Dark navy background with amber accents
  */
@@ -20,7 +20,7 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <div className="mb-4">
               <span className="text-2xl font-bold text-white" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
-                Premier Blasting
+                UK Shot Blasting Services
               </span>
             </div>
             <p className="text-sm leading-relaxed mb-6" style={{ color: '#9bb3bf', fontFamily: "'Montserrat', sans-serif" }}>
@@ -139,7 +139,7 @@ export default function Footer() {
       <div className="border-t" style={{ borderColor: 'rgba(255,255,255,0.08)' }}>
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-5 flex flex-col md:flex-row items-center justify-between gap-3">
           <p className="text-xs" style={{ color: '#6b8a96', fontFamily: "'Montserrat', sans-serif" }}>
-            © {year} Premier Blasting. All rights reserved.
+            © {year} UK Shot Blasting Services. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <Link href="/privacy-policy" className="text-xs hover:text-yellow-400 transition-colors" style={{ color: '#6b8a96', fontFamily: "'Montserrat', sans-serif" }}>

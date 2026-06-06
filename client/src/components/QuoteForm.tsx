@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — Quote Form Component
+ * UK Shot Blasting Services — Quote Form Component
  * 100% Shot Blasting Services focused
  */
 

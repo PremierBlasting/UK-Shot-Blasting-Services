@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — useScrollAnimation hook
+ * UK Shot Blasting Services — useScrollAnimation hook
  * Adds 'visible' class to elements when they enter the viewport
  */
 

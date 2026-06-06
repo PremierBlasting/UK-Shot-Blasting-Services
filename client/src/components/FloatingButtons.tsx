@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — Floating Buttons
+ * UK Shot Blasting Services — Floating Buttons
  * Scroll to top + WhatsApp chat button
  */
 

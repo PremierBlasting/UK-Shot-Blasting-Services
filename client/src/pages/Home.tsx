@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — Home Page
+ * UK Shot Blasting Services — Home Page
  * 100% Shot Blasting Services focused
  * Design: Dark Authority with Warm Accents
  */
@@ -229,9 +229,9 @@ export default function Home() {
       <section className="py-20 md:py-28 bg-white" ref={whyRef}>
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="text-center mb-14 fade-up">
-            <div className="section-label mb-3">Why Premier Blasting</div>
+            <div className="section-label mb-3">Why UK Shot Blasting Services</div>
             <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>
-              Why Choose Premier Blasting?
+              Why Choose UK Shot Blasting Services?
             </h2>
             <span className="accent-rule-center" />
             <p className="text-base max-w-2xl mx-auto mt-4" style={{ color: '#555', fontFamily: "'Montserrat', sans-serif" }}>
@@ -268,7 +268,7 @@ export default function Home() {
               </h2>
               <span className="accent-rule" />
               <p className="text-base leading-relaxed mb-5" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif" }}>
-                Premier Blasting is a specialist shot blasting company serving commercial, industrial and construction clients across the UK. We prepare floors, steel, masonry and industrial structures to the exact surface profiles required for coatings, linings and protective finishes to perform as specified.
+                UK Shot Blasting Services is a specialist shot blasting company serving commercial, industrial and construction clients across the UK. We prepare floors, steel, masonry and industrial structures to the exact surface profiles required for coatings, linings and protective finishes to perform as specified.
               </p>
               <p className="text-base leading-relaxed mb-8" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif" }}>
                 With over 15 years of experience and a fleet of specialist equipment, we handle projects of all scales — from a single container to large industrial complexes. We're fully insured, committed to clean working practices, and focused on delivering the right surface profile, on programme, every time.
@@ -292,7 +292,7 @@ export default function Home() {
               <div className="col-span-3">
                 <img
                   src="https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/about-team-QHFckZW4wgPzvcqhb3PFyK.webp"
-                  alt="Premier Blasting team at work"
+                  alt="UK Shot Blasting Services team at work"
                   className="w-full h-56 object-cover rounded-sm"
                 />
               </div>

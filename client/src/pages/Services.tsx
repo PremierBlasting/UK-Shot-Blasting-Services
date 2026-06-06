@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — Services Listing Page
+ * UK Shot Blasting Services — Services Listing Page
  * 100% Shot Blasting Services focused
  */
 

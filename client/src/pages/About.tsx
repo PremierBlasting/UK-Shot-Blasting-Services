@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — About Us Page
+ * UK Shot Blasting Services — About Us Page
  * 100% Shot Blasting Services focused
  */
 
@@ -25,7 +25,7 @@ export default function About() {
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, rgba(26,51,65,0.93) 0%, rgba(26,51,65,0.7) 60%, rgba(26,51,65,0.4) 100%)' }} />
         <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8">
           <div className="section-label mb-3">Our Story</div>
-          <h1 className="section-heading text-4xl md:text-5xl text-white mb-4 max-w-2xl">About Premier Blasting</h1>
+          <h1 className="section-heading text-4xl md:text-5xl text-white mb-4 max-w-2xl">About UK Shot Blasting Services</h1>
           <span className="accent-rule" />
           <p className="text-base max-w-xl mt-4" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif", lineHeight: '1.75' }}>
             Specialist shot blasting contractors serving commercial, industrial and construction clients across the UK.
@@ -45,20 +45,20 @@ export default function About() {
               <span className="accent-rule" />
               <div className="space-y-4 mt-6">
                 <p className="text-base leading-relaxed" style={{ color: '#3d4f5a', fontFamily: "'Montserrat', sans-serif" }}>
-                  Premier Blasting is a specialist shot blasting company with over 15 years of experience preparing surfaces for commercial, industrial and construction clients across the UK. We prepare floors, structural steel, masonry and industrial structures to the exact surface profiles required for coatings, linings and protective finishes to perform as specified.
+                  UK Shot Blasting Services is a specialist shot blasting company with over 15 years of experience preparing surfaces for commercial, industrial and construction clients across the UK. We prepare floors, structural steel, masonry and industrial structures to the exact surface profiles required for coatings, linings and protective finishes to perform as specified.
                 </p>
                 <p className="text-base leading-relaxed" style={{ color: '#3d4f5a', fontFamily: "'Montserrat', sans-serif" }}>
                   We operate a fleet of purpose-built shot blasting machines — from compact units for confined spaces to large self-propelled models capable of covering thousands of square metres. Every machine is fitted with integrated dust collection to keep your site clean and operations running.
                 </p>
                 <p className="text-base leading-relaxed" style={{ color: '#3d4f5a', fontFamily: "'Montserrat', sans-serif" }}>
-                  We're fully insured, committed to clean working practices, and focused on delivering the right surface profile, on programme, every time. That's why flooring contractors, facilities managers, construction companies and industrial clients across the UK trust Premier Blasting with their surface preparation requirements.
+                  We're fully insured, committed to clean working practices, and focused on delivering the right surface profile, on programme, every time. That's why flooring contractors, facilities managers, construction companies and industrial clients across the UK trust UK Shot Blasting Services with their surface preparation requirements.
                 </p>
               </div>
             </div>
             <div>
               <img
                 src="https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/hero-blasting-CxLgsCsnbayi3X8FFwT59C.webp"
-                alt="Premier Blasting shot blasting operation"
+                alt="UK Shot Blasting Services shot blasting operation"
                 className="w-full h-80 object-cover rounded-sm shadow-lg"
                 loading="lazy"
               />

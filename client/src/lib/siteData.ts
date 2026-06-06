@@ -1,8 +1,8 @@
-// Premier Blasting — Site Data
+// UK Shot Blasting Services — Site Data
 // 100% focused on Shot Blasting Services
 
 export const SITE = {
-  name: 'Premier Blasting',
+  name: 'UK Shot Blasting Services',
   tagline: 'Specialist Shot Blasting Company in the UK',
   phone: '07970 566409',
   phoneHref: 'tel:07970566409',
@@ -154,25 +154,25 @@ export const TESTIMONIALS = [
   {
     name: 'Sarah M.',
     role: 'Facilities Manager, Birmingham',
-    text: '"We needed fire damage restoration on our warehouse steel frames and Premier Blasting delivered exactly what they promised. Fast turnaround, thorough cleanup, and the price was fair. They saved us thousands versus replacement."',
+    text: '"We needed fire damage restoration on our warehouse steel frames and UK Shot Blasting Services delivered exactly what they promised. Fast turnaround, thorough cleanup, and the price was fair. They saved us thousands versus replacement."',
     rating: 5,
   },
   {
     name: 'Mark L.',
     role: 'Commercial Property Owner, Manchester',
-    text: '"Premier Blasting did an exceptional job on our commercial property\'s exterior brickwork. Years of grime and pollution were removed, making the building look brand new. Professional, efficient, and great value."',
+    text: '"UK Shot Blasting Services did an exceptional job on our commercial property\'s exterior brickwork. Years of grime and pollution were removed, making the building look brand new. Professional, efficient, and great value."',
     rating: 5,
   },
   {
     name: 'James T.',
     role: 'Flooring Contractor, Yorkshire',
-    text: '"I\'ve used Premier Blasting on multiple floor preparation contracts. Consistent surface profiles every time, clean operation, and they always work around our programme. My go-to shot blasting subcontractor."',
+    text: '"I\'ve used UK Shot Blasting Services on multiple floor preparation contracts. Consistent surface profiles every time, clean operation, and they always work around our programme. My go-to shot blasting subcontractor."',
     rating: 5,
   },
   {
     name: 'David R.',
     role: 'Operations Manager, Logistics Company',
-    text: '"Had our entire warehouse floor shot blasted and recoated. Premier Blasting completed the prep work over a weekend to minimise disruption. Excellent surface profile, the coating has been flawless for two years."',
+    text: '"Had our entire warehouse floor shot blasted and recoated. UK Shot Blasting Services completed the prep work over a weekend to minimise disruption. Excellent surface profile, the coating has been flawless for two years."',
     rating: 5,
   },
 ];
@@ -200,7 +200,7 @@ export const FAQS = [
   },
   {
     q: 'Are you fully insured?',
-    a: 'Yes — Premier Blasting carries comprehensive public liability insurance and employer\'s liability insurance. We are happy to provide copies of our insurance certificates on request. All our technicians are trained and experienced, and we conduct thorough risk assessments before commencing any project.',
+    a: 'Yes — UK Shot Blasting Services carries comprehensive public liability insurance and employer\'s liability insurance. We are happy to provide copies of our insurance certificates on request. All our technicians are trained and experienced, and we conduct thorough risk assessments before commencing any project.',
   },
   {
     q: 'Do you cover my area?',

@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — Header Component
+ * UK Shot Blasting Services — Header Component
  * Design: Dark Authority with Warm Accents
  * Two-tier sticky header: top utility bar (dark navy) + main nav (white)
  */
@@ -77,7 +77,7 @@ export default function Header() {
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2 no-underline">
               <span className="font-bold text-xl" style={{ fontFamily: "'Playfair Display', Georgia, serif", color: '#26495c' }}>
-                Premier Blasting
+                UK Shot Blasting Services
               </span>
             </Link>
 

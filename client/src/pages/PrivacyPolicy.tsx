@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — Privacy Policy Page
+ * UK Shot Blasting Services — Privacy Policy Page
  */
 
 import { useEffect } from 'react';
@@ -25,7 +25,7 @@ export default function PrivacyPolicy() {
             <div>
               <h2 className="text-xl font-bold mb-3" style={{ fontFamily: "'Playfair Display', serif", color: '#1a3341' }}>1. Introduction</h2>
               <p className="text-sm leading-relaxed" style={{ color: '#3d4f5a' }}>
-                Premier Blasting ("we", "our", "us") is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you visit our website or contact us about our services.
+                UK Shot Blasting Services ("we", "our", "us") is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you visit our website or contact us about our services.
               </p>
             </div>
             <div>

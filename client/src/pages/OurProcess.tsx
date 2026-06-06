@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — Our Process Page
+ * UK Shot Blasting Services — Our Process Page
  * 100% Shot Blasting Services focused
  */
 

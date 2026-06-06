@@ -1,5 +1,5 @@
 /* 
- * Premier Blasting — Design System
+ * UK Shot Blasting Services — Design System
  * Style: Dark Authority with Warm Accents
  * Primary: #26495c (slate teal), Dark: #1a3341 (deep navy)
  * Accent: #d4a843 (amber-brass) for CTAs
@@ -49,7 +49,7 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
   
-  /* Premier Blasting brand colours */
+  /* UK Shot Blasting Services brand colours */
   --color-brand-primary: oklch(0.38 0.06 220);
   --color-brand-dark: oklch(0.28 0.05 220);
   --color-brand-amber: oklch(0.72 0.14 75);

@@ -1,5 +1,5 @@
 /**
- * Premier Blasting — App Router
+ * UK Shot Blasting Services — App Router
  * Design: Dark Authority with Warm Accents
  */
 
