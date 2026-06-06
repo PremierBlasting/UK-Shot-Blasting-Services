@@ -7,10 +7,10 @@ export const SITE = {
   phone: '07970 566409',
   phoneHref: 'tel:07970566409',
   whatsapp: 'https://wa.me/447970566409',
-  email: 'enquiry@premierblasting.co.uk',
-  emailHref: 'mailto:enquiry@premierblasting.co.uk',
-  facebook: 'https://www.facebook.com/PremierBlastingUK',
-  instagram: 'https://www.instagram.com/premierblastinguk',
+  email: 'enquiry@ukshotblastingservices.co.uk',
+  emailHref: 'mailto:enquiry@ukshotblastingservices.co.uk',
+  facebook: 'https://www.facebook.com/UKShotBlastingServices',
+  instagram: 'https://www.instagram.com/ukshotblastingservices',
   linkedin: '#',
   rating: '4.9',
   reviewCount: 16,
@@ -45,7 +45,7 @@ We work with flooring contractors, facilities managers, warehouse operators, and
       'Integrated dust collection — minimal disruption to operations',
       'Works on concrete, screed, power-floated and granolithic floors',
     ],
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/steel-blasting-Yr5JYcHiAMDvCSqFgNdoqT.webp',
     icon: 'floor',
   },
   {
@@ -125,7 +125,7 @@ Our team is experienced in working in post-fire environments and understands the
       'Works with loss adjusters and restoration contractors',
       'Documentation provided for insurance purposes',
     ],
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/63/Before%20After%20Shot%20Sandblasting-631ba879.jpeg',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp',
     icon: 'fire',
   },
   {
@@ -145,7 +145,7 @@ We assess your floor condition, identify any existing contamination or failed co
       'Integrated dust collection — operations can continue nearby',
       'Experience across warehousing, manufacturing and logistics',
     ],
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/ea/Very%20Large%20Building%20SB%20Whole%20After%201-eaf6c05e.jpeg',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/about-team-QHFckZW4wgPzvcqhb3PFyK.webp',
     icon: 'industrial',
   },
 ];
@@ -246,7 +246,7 @@ export const PORTFOLIO_ITEMS = [
   {
     title: 'Warehouse Floor Preparation',
     desc: 'Shot blasting a 5,000m² warehouse floor to CSP 4 for epoxy coating.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/steel-blasting-Yr5JYcHiAMDvCSqFgNdoqT.webp',
   },
   {
     title: 'Commercial Building Facade',
@@ -261,7 +261,7 @@ export const PORTFOLIO_ITEMS = [
   {
     title: 'Fire Damage Restoration',
     desc: 'Removing smoke residue and char from a fire-damaged warehouse.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/63/Before%20After%20Shot%20Sandblasting-631ba879.jpeg',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp',
   },
   {
     title: 'Container Fleet Blasting',
@@ -271,6 +271,6 @@ export const PORTFOLIO_ITEMS = [
   {
     title: 'Industrial Floor Recoat Prep',
     desc: 'Stripping failed floor coating and preparing for heavy-duty recoat.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/ea/Very%20Large%20Building%20SB%20Whole%20After%201-eaf6c05e.jpeg',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/about-team-QHFckZW4wgPzvcqhb3PFyK.webp',
   },
 ];

@@ -12,7 +12,7 @@ const EXTENDED_PORTFOLIO = [
   {
     title: 'Brick Facade Cleaning',
     desc: 'Removing decades of pollution from a commercial building exterior.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/63/Before%20After%20Shot%20Sandblasting-631ba879.jpeg',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp',
   },
   {
     title: 'Steel Frame Preparation',
@@ -22,7 +22,7 @@ const EXTENDED_PORTFOLIO = [
   {
     title: 'Factory Floor Recoat Prep',
     desc: 'Stripping failed coating and preparing for heavy-duty recoat.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/steel-blasting-Yr5JYcHiAMDvCSqFgNdoqT.webp',
   },
 ];
 
@@ -54,13 +54,13 @@ export default function OurWork() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
             {[
               {
-                before: 'https://premierblasting.co.uk/media/yootheme/cache/63/Before%20After%20Shot%20Sandblasting-631ba879.jpeg',
-                after: 'https://premierblasting.co.uk/media/yootheme/cache/ea/Very%20Large%20Building%20SB%20Whole%20After%201-eaf6c05e.jpeg',
+                before: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp',
+                after: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/about-team-QHFckZW4wgPzvcqhb3PFyK.webp',
                 title: 'Commercial Building Facade',
               },
               {
                 before: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp',
-                after: 'https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png',
+                after: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/steel-blasting-Yr5JYcHiAMDvCSqFgNdoqT.webp',
                 title: 'Industrial Floor Preparation',
               },
             ].map((item) => (

@@ -187,12 +187,12 @@ export default function Home() {
             <div className="rounded-sm overflow-hidden shadow-lg">
               <div className="grid grid-cols-2">
                 <div className="relative">
-                  <img src="https://premierblasting.co.uk/media/yootheme/cache/63/Before%20After%20Shot%20Sandblasting-631ba879.jpeg"
+                  <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp"
                     alt="Before shot blasting" className="w-full h-64 object-cover" />
                   <div className="absolute top-3 left-3 bg-black/70 text-white text-xs font-bold px-3 py-1 rounded-sm uppercase tracking-wider" style={{ fontFamily: "'Montserrat', sans-serif" }}>Before</div>
                 </div>
                 <div className="relative">
-                  <img src="https://premierblasting.co.uk/media/yootheme/cache/ea/Very%20Large%20Building%20SB%20Whole%20After%201-eaf6c05e.jpeg"
+                  <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/about-team-QHFckZW4wgPzvcqhb3PFyK.webp"
                     alt="After shot blasting" className="w-full h-64 object-cover" />
                   <div className="absolute top-3 right-3 text-white text-xs font-bold px-3 py-1 rounded-sm uppercase tracking-wider" style={{ fontFamily: "'Montserrat', sans-serif", backgroundColor: '#d4a843', color: '#1a1a1a' }}>After</div>
                 </div>
@@ -209,7 +209,7 @@ export default function Home() {
                   <div className="absolute top-3 left-3 bg-black/70 text-white text-xs font-bold px-3 py-1 rounded-sm uppercase tracking-wider" style={{ fontFamily: "'Montserrat', sans-serif" }}>Before</div>
                 </div>
                 <div className="relative">
-                  <img src="https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png"
+                  <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/steel-blasting-Yr5JYcHiAMDvCSqFgNdoqT.webp"
                     alt="After floor shot blasting" className="w-full h-64 object-cover" />
                   <div className="absolute top-3 right-3 text-white text-xs font-bold px-3 py-1 rounded-sm uppercase tracking-wider" style={{ fontFamily: "'Montserrat', sans-serif", backgroundColor: '#d4a843', color: '#1a1a1a' }}>After</div>
                 </div>
