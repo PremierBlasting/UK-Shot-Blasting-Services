@@ -1,5 +1,6 @@
 /**
  * Premier Blasting — FAQs Page
+ * 100% Shot Blasting Services focused
  */
 
 import { useEffect, useState } from 'react';
@@ -21,7 +22,7 @@ export default function FAQs() {
           <h1 className="section-heading text-4xl md:text-5xl text-white mb-4">Frequently Asked Questions</h1>
           <span className="accent-rule-center" />
           <p className="text-base max-w-2xl mx-auto mt-4" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif" }}>
-            Everything you need to know about our blasting services. Can't find what you're looking for? Give us a call.
+            Everything you need to know about our shot blasting services. Can't find what you're looking for? Give us a call.
           </p>
         </div>
       </section>
@@ -34,15 +35,10 @@ export default function FAQs() {
               <div key={i} className="border rounded-sm overflow-hidden" style={{ borderColor: '#e5e7eb' }}>
                 <button
                   className="w-full flex items-center justify-between px-6 py-5 text-left transition-colors duration-150"
-                  style={{
-                    backgroundColor: openFaq === i ? '#26495c' : 'white',
-                    fontFamily: "'Montserrat', sans-serif",
-                  }}
+                  style={{ backgroundColor: openFaq === i ? '#26495c' : 'white', fontFamily: "'Montserrat', sans-serif" }}
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
                 >
-                  <span className="font-semibold text-sm pr-4" style={{ color: openFaq === i ? 'white' : '#1a3341' }}>
-                    {faq.q}
-                  </span>
+                  <span className="font-semibold text-sm pr-4" style={{ color: openFaq === i ? 'white' : '#1a3341' }}>{faq.q}</span>
                   {openFaq === i
                     ? <ChevronUp size={18} style={{ color: '#d4a843', flexShrink: 0 }} />
                     : <ChevronDown size={18} style={{ color: '#26495c', flexShrink: 0 }} />
@@ -50,9 +46,7 @@ export default function FAQs() {
                 </button>
                 {openFaq === i && (
                   <div className="px-6 py-5 border-t" style={{ borderColor: '#e5e7eb', backgroundColor: '#fafafa' }}>
-                    <p className="text-sm leading-relaxed" style={{ color: '#555', fontFamily: "'Montserrat', sans-serif" }}>
-                      {faq.a}
-                    </p>
+                    <p className="text-sm leading-relaxed" style={{ color: '#555', fontFamily: "'Montserrat', sans-serif" }}>{faq.a}</p>
                   </div>
                 )}
               </div>
@@ -66,7 +60,7 @@ export default function FAQs() {
         <div className="max-w-7xl mx-auto px-4 md:px-8 text-center">
           <h2 className="section-heading text-2xl md:text-3xl mb-4" style={{ color: '#1a3341' }}>Still Have Questions?</h2>
           <p className="text-base mb-8" style={{ color: '#555', fontFamily: "'Montserrat', sans-serif" }}>
-            Our team is happy to answer any questions about your specific project.
+            Our team is happy to discuss your specific project requirements.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link href="/get-a-quote" className="btn-primary">Get a Free Quote</Link>

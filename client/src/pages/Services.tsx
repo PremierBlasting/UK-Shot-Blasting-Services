@@ -1,25 +1,26 @@
 /**
  * Premier Blasting — Services Listing Page
+ * 100% Shot Blasting Services focused
  */
 
 import { useEffect } from 'react';
 import { Link } from 'wouter';
-import { ArrowRight, CheckCircle } from 'lucide-react';
-import { SERVICES } from '@/lib/siteData';
+import { ArrowRight } from 'lucide-react';
+import { SERVICES, SITE } from '@/lib/siteData';
 
 export default function Services() {
   useEffect(() => { window.scrollTo(0, 0); }, []);
 
   return (
     <div className="min-h-screen">
-      {/* Page Hero */}
+      {/* Hero */}
       <section className="py-20 md:py-28" style={{ backgroundColor: '#26495c' }}>
         <div className="max-w-7xl mx-auto px-4 md:px-8 text-center">
-          <div className="section-label mb-3">What We Offer</div>
-          <h1 className="section-heading text-4xl md:text-5xl text-white mb-4">Our Precision Blasting Services</h1>
+          <div className="section-label mb-3">What We Do</div>
+          <h1 className="section-heading text-4xl md:text-5xl text-white mb-4">Our Shot Blasting Services</h1>
           <span className="accent-rule-center" />
           <p className="text-base max-w-2xl mx-auto mt-4" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif", lineHeight: '1.75' }}>
-            From delicate oak beam restoration to heavy-duty steel container prep, our precision techniques protect what matters.
+            From industrial floor preparation to structural steel blasting, we deliver the surface profiles and cleanliness required for coatings to perform as specified.
           </p>
         </div>
       </section>
@@ -57,7 +58,7 @@ export default function Services() {
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link href="/get-a-quote" className="btn-primary">Get Your Free Quote</Link>
-            <a href="tel:07970566409" className="btn-outline-white">Call 07970 566409</a>
+            <a href={SITE.phoneHref} className="btn-outline-white">Call {SITE.phone}</a>
           </div>
         </div>
       </section>

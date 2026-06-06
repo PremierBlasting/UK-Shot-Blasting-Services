@@ -1,5 +1,6 @@
 /**
  * Premier Blasting — Service Detail Page
+ * 100% Shot Blasting Services focused
  */
 
 import { useEffect } from 'react';
@@ -43,7 +44,7 @@ export default function ServiceDetail() {
           <Link href="/services" className="inline-flex items-center gap-2 text-sm mb-6 hover:text-yellow-400 transition-colors" style={{ color: '#9bb3bf', fontFamily: "'Montserrat', sans-serif" }}>
             <ArrowLeft size={14} /> Back to Services
           </Link>
-          <div className="section-label mb-3">Our Services</div>
+          <div className="section-label mb-3">Shot Blasting Services</div>
           <h1 className="section-heading text-4xl md:text-5xl text-white mb-4 max-w-2xl">{service.title}</h1>
           <span className="accent-rule" />
           <p className="text-base max-w-xl mt-4" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif", lineHeight: '1.75' }}>
@@ -68,9 +69,7 @@ export default function ServiceDetail() {
 
               {/* Benefits */}
               <div className="mt-10 p-8 rounded-sm" style={{ backgroundColor: '#f5f2ed' }}>
-                <h3 className="text-xl font-bold mb-5" style={{ fontFamily: "'Playfair Display', serif", color: '#1a3341' }}>
-                  Key Benefits
-                </h3>
+                <h3 className="text-xl font-bold mb-5" style={{ fontFamily: "'Playfair Display', serif", color: '#1a3341' }}>Key Benefits</h3>
                 <ul className="space-y-3">
                   {service.benefits.map((benefit) => (
                     <li key={benefit} className="flex items-start gap-3">
@@ -83,9 +82,7 @@ export default function ServiceDetail() {
 
               {/* Other Services */}
               <div className="mt-12">
-                <h3 className="text-xl font-bold mb-6" style={{ fontFamily: "'Playfair Display', serif", color: '#1a3341' }}>
-                  Other Services
-                </h3>
+                <h3 className="text-xl font-bold mb-6" style={{ fontFamily: "'Playfair Display', serif", color: '#1a3341' }}>Other Services</h3>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   {otherServices.map((s) => (
                     <Link key={s.slug} href={`/services/${s.slug}`} className="service-card block no-underline">

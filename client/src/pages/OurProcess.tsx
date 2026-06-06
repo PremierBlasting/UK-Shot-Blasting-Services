@@ -1,5 +1,6 @@
 /**
  * Premier Blasting — Our Process Page
+ * 100% Shot Blasting Services focused
  */
 
 import { useEffect } from 'react';
@@ -19,7 +20,7 @@ export default function OurProcess() {
           <h1 className="section-heading text-4xl md:text-5xl text-white mb-4">Our Simple 4-Step Process</h1>
           <span className="accent-rule-center" />
           <p className="text-base max-w-2xl mx-auto mt-4" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif" }}>
-            From initial enquiry to sparkling clean surfaces, we make restoration effortless.
+            From initial enquiry to a surface ready for coating — we make the process straightforward and hassle-free.
           </p>
         </div>
       </section>
@@ -29,14 +30,12 @@ export default function OurProcess() {
         <div className="max-w-5xl mx-auto px-4 md:px-8">
           <div className="space-y-16">
             {PROCESS_STEPS.map((step, i) => (
-              <div key={step.number} className={`grid grid-cols-1 md:grid-cols-2 gap-10 items-center ${i % 2 === 1 ? 'md:flex-row-reverse' : ''}`}>
+              <div key={step.number} className={`grid grid-cols-1 md:grid-cols-2 gap-10 items-center`}>
                 <div className={i % 2 === 1 ? 'md:order-2' : ''}>
                   <div className="process-step-number mb-3">{step.number}</div>
                   <h2 className="section-heading text-2xl md:text-3xl mb-4" style={{ color: '#1a3341' }}>{step.title}</h2>
                   <span className="accent-rule" />
-                  <p className="text-base leading-relaxed mt-4" style={{ color: '#3d4f5a', fontFamily: "'Montserrat', sans-serif" }}>
-                    {step.desc}
-                  </p>
+                  <p className="text-base leading-relaxed mt-4" style={{ color: '#3d4f5a', fontFamily: "'Montserrat', sans-serif" }}>{step.desc}</p>
                 </div>
                 <div className={`rounded-sm overflow-hidden ${i % 2 === 1 ? 'md:order-1' : ''}`}
                   style={{ backgroundColor: '#f5f2ed', minHeight: '200px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '3rem' }}>
@@ -70,19 +69,17 @@ export default function OurProcess() {
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="text-center mb-14">
             <div className="section-label mb-3">Our Commitment</div>
-            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>
-              What to Expect on Every Project
-            </h2>
+            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>What to Expect on Every Project</h2>
             <span className="accent-rule-center" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { title: 'Clear Communication', desc: 'You\'ll always know what\'s happening, when, and why. We keep you informed at every stage.' },
-              { title: 'Punctual Arrival', desc: 'We respect your time. Our team arrives when we say we will and works efficiently throughout.' },
-              { title: 'Surface Protection', desc: 'We protect all surrounding surfaces before any blasting begins. Your property is treated with care.' },
-              { title: 'Precision Technique', desc: 'The right method and media for every surface. We never take a one-size-fits-all approach.' },
-              { title: 'Thorough Cleanup', desc: 'Every project ends with a comprehensive cleanup. We remove all debris, dust and media.' },
-              { title: 'Final Inspection', desc: 'We walk through the completed work with you before we leave to ensure you\'re completely satisfied.' },
+              { title: 'Clear Communication', desc: 'You\'ll always know what\'s happening, when, and why. We keep you informed at every stage of the project.' },
+              { title: 'Punctual Arrival', desc: 'We respect your programme. Our team arrives when we say we will and works efficiently throughout.' },
+              { title: 'Area Protection', desc: 'We protect all surrounding surfaces and equipment before any blasting begins.' },
+              { title: 'Correct Surface Profile', desc: 'The right machine settings and media for every surface. We never take a one-size-fits-all approach.' },
+              { title: 'Clean Operation', desc: 'Integrated dust collection on all machines. Adjacent operations can continue with minimal disruption.' },
+              { title: 'Final Inspection', desc: 'We inspect the completed surface with you before handover to confirm it meets specification.' },
             ].map((item) => (
               <div key={item.title} className="bg-white p-6 rounded-sm shadow-sm flex gap-4">
                 <CheckCircle size={20} className="flex-shrink-0 mt-0.5" style={{ color: '#d4a843' }} />

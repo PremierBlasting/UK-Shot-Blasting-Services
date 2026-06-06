@@ -1,9 +1,9 @@
 // Premier Blasting — Site Data
-// All copy, navigation, services, FAQs, testimonials, etc.
+// 100% focused on Shot Blasting Services
 
 export const SITE = {
   name: 'Premier Blasting',
-  tagline: 'Specialist Soda & Sandblasting Company in the UK',
+  tagline: 'Specialist Shot Blasting Company in the UK',
   phone: '07970 566409',
   phoneHref: 'tel:07970566409',
   whatsapp: 'https://wa.me/447970566409',
@@ -29,134 +29,128 @@ export const NAV_LINKS = [
 
 export const SERVICES = [
   {
-    slug: 'oak-beam-restoration',
-    title: 'Oak Beam Restoration',
-    shortDesc: 'Restore the natural warmth and character hidden beneath layers of paint and dark varnish.',
-    fullDesc: `Restore the natural warmth and character hidden beneath layers of paint and dark varnish. Our precision micro-blasting gently strips beams without gouging or damaging the original timber grain.`,
-    longDesc: `There is nothing quite like the beauty of exposed oak beams in a period property. Over the years, however, layers of paint, varnish, and dark stain can obscure the natural grain and warmth of the original timber. Our specialist oak beam restoration service uses precision micro-blasting technology to gently and safely strip away these coatings — revealing the stunning natural wood beneath.
+    slug: 'concrete-floor-shot-blasting',
+    title: 'Concrete Floor Shot Blasting',
+    shortDesc: 'Prepare concrete and screed floors to the precise surface profile required for coatings, overlays and industrial finishes.',
+    fullDesc: `Prepare concrete and screed floors to the precise surface profile required for coatings, overlays and industrial finishes. Our shot blasting creates the perfect mechanical key for epoxy, resin and polyurethane floor systems.`,
+    longDesc: `The performance and longevity of any floor coating or overlay depends entirely on the quality of the surface preparation beneath it. Our concrete floor shot blasting service uses self-propelled, dust-controlled shot blasting machines to prepare floors to the exact surface profile specified by coating manufacturers — ensuring maximum adhesion and a finish that lasts.
 
-Unlike sanding or chemical stripping, our micro-blasting technique is carefully controlled to work with the contours of the timber, not against them. We adjust the pressure and media to suit the hardness and condition of each beam, ensuring we never gouge, score, or damage the original grain. The result is a beautifully restored surface that retains all the character and texture of the original oak.
+Shot blasting removes laitance, old coatings, contamination, and surface irregularities from concrete and screed floors, simultaneously creating a mechanical key that allows epoxy, resin, polyurethane and specialist industrial floor finishes to bond correctly. Unlike grinding or scarifying, shot blasting produces a consistent, controlled profile across the entire floor area with minimal dust and disruption.
 
-We work on all types of period properties — from Cotswold farmhouses and Tudor cottages to Victorian terraces and converted barns. Whether you have a single feature beam or an entire vaulted ceiling, our team will assess the project thoroughly and provide a clear, fixed-price quote before any work begins.`,
+We work with flooring contractors, facilities managers, warehouse operators, and direct clients across the commercial, industrial, retail and logistics sectors. Our machines range from compact units for tight spaces to large self-propelled models capable of covering thousands of square metres efficiently. We assess your floor, recommend the appropriate surface profile (CSP 1–9), and provide a clear programme of works to fit around your operational requirements.`,
     benefits: [
-      'Precision micro-blasting — no gouging or grain damage',
-      'Works on all timber types and conditions',
-      'Indoor work — full dust containment included',
-      'Leaves timber ready for oiling, waxing or sealing',
-      'Suitable for listed buildings and heritage properties',
-    ],
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/oak-beams-hero-H3uAe9YKdEa2PC7k9MtJoe.webp',
-    icon: '🪵',
-  },
-  {
-    slug: 'staircase-banister-stripping',
-    title: 'Staircase & Banister Stripping',
-    shortDesc: 'Transform tired, painted staircases back to stunning natural wood.',
-    fullDesc: `Transform tired, painted staircases back to stunning natural wood. Our soda blasting technique works on intricate spindles and carvings where hand-sanding simply can't reach.`,
-    longDesc: `A painted staircase can hide years of accumulated coatings that dull the natural beauty of the original wood. Our staircase and banister stripping service uses soda blasting — a gentle, non-abrasive technique — to remove paint and varnish from even the most intricate spindles, newel posts, and carved details.
-
-Soda blasting is the ideal method for staircases because it is kind to the wood surface, leaves no residue that could interfere with new finishes, and can reach into the tight angles and recesses that hand-sanding or chemical stripping simply cannot access. The sodium bicarbonate media we use is water-soluble, making cleanup straightforward and leaving the timber ready for your chosen finish.
-
-We work around your schedule and take every precaution to protect the surrounding areas of your home. Our team brings full dust containment equipment and leaves your property spotless after every job.`,
-    benefits: [
-      'Soda blasting — gentle on intricate woodwork',
-      'Reaches spindles, carvings and tight angles',
-      'No chemical residue — timber ready for finishing',
-      'Full dust containment — suitable for occupied homes',
-      'Works on pine, oak, mahogany and all hardwoods',
-    ],
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/88/Great%20Oak%20Beams%20Before%20And%20After-881771f9.png',
-    icon: '🪜',
-  },
-  {
-    slug: 'brick-stone-cleaning',
-    title: 'Brick & Stone Cleaning',
-    shortDesc: 'Remove decades of pollution, paint overspray and biological growth from exterior and interior masonry.',
-    fullDesc: `Remove decades of pollution, paint overspray and biological growth from exterior and interior masonry. We restore original brickwork and stonework to its former glory without harsh chemicals.`,
-    longDesc: `Brick and stonework can accumulate decades of pollution, biological growth, paint overspray, and general grime that gradually obscures the original character of a building. Our specialist masonry cleaning service uses precision blasting techniques to safely remove these deposits and restore the surface to its original appearance.
-
-We select the appropriate blasting method and media for each project — whether that is a gentle soda blast for delicate limestone, a controlled wet blast for Victorian terracotta, or a more robust sand blast for heavily soiled industrial brickwork. Our approach is always to use the least aggressive technique that achieves the desired result, protecting the integrity of the masonry.
-
-From residential period properties to commercial buildings, we have the expertise and equipment to handle projects of any scale. We can work at height using scaffolding or cherry pickers, and our team is experienced in working on listed buildings and conservation areas where sensitive techniques are essential.`,
-    benefits: [
-      'Removes pollution, paint, and biological growth',
-      'Appropriate technique selected for each stone type',
-      'Safe for listed buildings and conservation areas',
-      'No harsh chemicals — no residue left behind',
-      'Works on brick, limestone, sandstone, granite, terracotta',
-    ],
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp',
-    icon: '🧱',
-  },
-  {
-    slug: 'commercial-floor-preparation',
-    title: 'Commercial Floor Preparation',
-    shortDesc: 'Prepare concrete, screed and industrial floors for new coatings or overlays.',
-    fullDesc: `Prepare concrete, screed and industrial floors for new coatings or overlays. Our shot blasting creates the perfect surface profile for epoxy, resin and specialist floor finishes.`,
-    longDesc: `The performance and longevity of any floor coating or overlay depends entirely on the quality of the surface preparation. Our commercial floor preparation service uses shot blasting to create the precise surface profile required for epoxy, resin, polyurethane, and specialist industrial floor finishes to bond correctly and last for years.
-
-Shot blasting is the most effective method for preparing large concrete and screed floors. It removes laitance, old coatings, contamination, and surface irregularities while simultaneously creating a mechanical key that maximises adhesion. Our self-propelled shot blasting machines can cover large areas quickly and efficiently, with integrated dust collection systems that keep the working environment clean.
-
-We work with flooring contractors, facilities managers, and direct clients across the commercial, industrial, and retail sectors. Our team will assess your floor, recommend the appropriate surface profile, and provide a clear programme of works to fit around your operational requirements.`,
-    benefits: [
-      'Creates perfect surface profile for all floor coatings',
-      'Removes laitance, old coatings and contamination',
-      'Self-propelled machines for large areas',
-      'Integrated dust collection — minimal disruption',
-      'Works on concrete, screed and industrial floors',
+      'Achieves precise CSP surface profiles for all coating types',
+      'Removes laitance, old coatings and surface contamination',
+      'Self-propelled machines for large industrial areas',
+      'Integrated dust collection — minimal disruption to operations',
+      'Works on concrete, screed, power-floated and granolithic floors',
     ],
     image: 'https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png',
-    icon: '🏭',
+    icon: 'floor',
   },
   {
-    slug: 'fire-smoke-damage-restoration',
-    title: 'Fire & Smoke Damage Restoration',
-    shortDesc: 'Salvage fire-damaged timber, brick and steel without costly replacement.',
-    fullDesc: `Salvage fire-damaged timber, brick and steel without costly replacement. Our blasting removes smoke residue, char and odour-trapping deposits that cleaning alone cannot shift.`,
-    longDesc: `After a fire, the visible damage is often only part of the problem. Smoke residue, char deposits, and soot penetrate deep into timber, brick, and steel surfaces — causing ongoing odour problems and structural degradation that surface cleaning alone cannot address. Our fire and smoke damage restoration service uses specialist blasting techniques to remove these deposits thoroughly and prepare surfaces for repair or refinishing.
+    slug: 'steel-structural-shot-blasting',
+    title: 'Steel & Structural Shot Blasting',
+    shortDesc: 'Strip rust, mill scale and old coatings from structural steelwork, fabrications and steel frames to prepare for protective coating.',
+    fullDesc: `Strip rust, mill scale and old coatings from structural steelwork, fabrications and steel frames to prepare for protective coating. We achieve the surface cleanliness and profile required for coatings to perform as specified.`,
+    longDesc: `Structural steel is constantly under attack from corrosion, and the only way to ensure protective coatings perform as intended is to prepare the surface correctly before application. Our steel and structural shot blasting service removes rust, mill scale, old coatings and contamination from steelwork, achieving the surface cleanliness and anchor profile required by coating specifications.
 
-We work closely with loss adjusters, restoration contractors, and property owners to assess the extent of the damage and determine the most appropriate treatment for each material. In many cases, blasting can salvage structural timber, brickwork, and steelwork that would otherwise require costly replacement — saving significant time and money on the overall restoration project.
+We work to recognised surface preparation grades, removing contaminants to the level required for primers and topcoats to bond correctly and provide long-term corrosion protection. Our team can work on-site at your facility or on location, depending on the nature and scale of the project.
 
-Our team is experienced in working in post-fire environments and understands the sensitivities involved. We work efficiently to minimise the disruption to the restoration programme and provide thorough documentation of our work for insurance purposes.`,
+From new fabrications requiring blast cleaning before first coat application, to existing structures needing maintenance blasting and recoating, we have the experience and equipment to handle projects of all scales. We work efficiently to minimise the time between blasting and coating application, reducing the risk of flash rusting.`,
     benefits: [
-      'Removes smoke residue, char and soot deposits',
-      'Salvages structural timber, brick and steel',
-      'Eliminates odour-trapping deposits',
+      'Removes rust, mill scale and old coatings thoroughly',
+      'Achieves specified surface cleanliness for coating application',
+      'On-site or facility-based blasting available',
+      'Prepares surface for maximum coating adhesion and longevity',
+      'Works on structural steel, fabrications, frames and columns',
+    ],
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/steel-blasting-Yr5JYcHiAMDvCSqFgNdoqT.webp',
+    icon: 'steel',
+  },
+  {
+    slug: 'brick-stone-shot-blasting',
+    title: 'Brick & Stone Shot Blasting',
+    shortDesc: 'Remove decades of pollution, paint, render and biological growth from brick and stone facades to restore original masonry.',
+    fullDesc: `Remove decades of pollution, paint, render and biological growth from brick and stone facades to restore original masonry. We select the appropriate blasting method and media for each substrate to achieve a clean finish without damage.`,
+    longDesc: `Brick and stonework accumulates decades of pollution, biological growth, paint overspray and general grime that gradually obscures the original character of a building. Our specialist masonry shot blasting and abrasive blasting service safely removes these deposits and restores the surface to its original appearance — without the use of harsh chemicals or high-pressure water that can damage pointing and saturate walls.
+
+We select the appropriate blasting method and media for each project — whether that is a controlled wet blast for Victorian terracotta, a fine abrasive blast for delicate limestone, or a more robust approach for heavily soiled industrial brickwork. Our approach is always to use the least aggressive technique that achieves the desired result, protecting the integrity of the masonry.
+
+From commercial buildings and industrial premises to heritage structures and civic buildings, we have the expertise and equipment to handle masonry blasting projects of any scale. We can work at height using scaffolding or MEWP access, and our team is experienced in working on listed buildings and conservation areas where sensitive techniques are essential.`,
+    benefits: [
+      'Removes pollution, paint, render and biological growth',
+      'Appropriate technique and media selected for each substrate',
+      'Safe for listed buildings and conservation areas',
+      'No harsh chemicals — no water saturation risk',
+      'Works on brick, limestone, sandstone, granite and terracotta',
+    ],
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp',
+    icon: 'brick',
+  },
+  {
+    slug: 'container-plant-shot-blasting',
+    title: 'Container & Plant Shot Blasting',
+    shortDesc: 'Strip rust, old coatings and corrosion from shipping containers, plant equipment, agricultural machinery and industrial vessels.',
+    fullDesc: `Strip rust, old coatings and corrosion from shipping containers, plant equipment, agricultural machinery and industrial vessels. We prepare metal surfaces for protective coatings that extend service life and prevent further deterioration.`,
+    longDesc: `Shipping containers, plant equipment, agricultural machinery and industrial vessels are subject to constant corrosion attack. When protective coatings fail, rust spreads rapidly — compromising structural integrity and shortening service life. Our container and plant shot blasting service removes rust, old coatings and corrosion thoroughly, preparing metal surfaces for new protective finishes that will last.
+
+We use abrasive blasting to achieve the surface cleanliness and profile required for coating manufacturers' specifications. Our team can work on-site at your yard or facility, or we can arrange collection and return for smaller items. We work efficiently to minimise downtime and get your equipment back into service as quickly as possible.
+
+From standard 20ft and 40ft shipping containers to bespoke fabrications, agricultural trailers, industrial tanks and pressure vessels, we have the experience and equipment to handle a wide range of plant and container blasting projects.`,
+    benefits: [
+      'Removes rust, old coatings and corrosion completely',
+      'On-site or facility-based work available',
+      'Prepares surface for maximum coating adhesion',
+      'Works on containers, plant, machinery and vessels',
+      'Extends service life and prevents further deterioration',
+    ],
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/steel-blasting-Yr5JYcHiAMDvCSqFgNdoqT.webp',
+    icon: 'container',
+  },
+  {
+    slug: 'fire-damage-shot-blasting',
+    title: 'Fire Damage Shot Blasting',
+    shortDesc: 'Remove smoke residue, char and soot deposits from fire-damaged brick, concrete and steel — salvaging structures without costly replacement.',
+    fullDesc: `Remove smoke residue, char and soot deposits from fire-damaged brick, concrete and steel — salvaging structures without costly replacement. Our blasting clears contamination that cleaning alone cannot shift, preparing surfaces for repair and reinstatement.`,
+    longDesc: `After a fire, smoke residue, char deposits and soot penetrate deep into brick, concrete and steel surfaces — causing ongoing odour problems, staining and surface degradation that surface cleaning alone cannot address. Our fire damage shot blasting service removes these deposits thoroughly, preparing structures for repair, reinstatement or recoating.
+
+We work closely with loss adjusters, restoration contractors and property owners to assess the extent of the damage and determine the most appropriate blasting treatment for each material. In many cases, shot blasting can salvage structural brickwork, concrete frames and steelwork that would otherwise require costly replacement — saving significant time and money on the overall restoration programme.
+
+Our team is experienced in working in post-fire environments and understands the sensitivities involved. We work efficiently to minimise disruption to the restoration programme and provide thorough documentation of our work for insurance purposes.`,
+    benefits: [
+      'Removes smoke residue, char and soot deposits thoroughly',
+      'Salvages structural brick, concrete and steel',
+      'Eliminates odour-trapping surface contamination',
       'Works with loss adjusters and restoration contractors',
       'Documentation provided for insurance purposes',
     ],
     image: 'https://premierblasting.co.uk/media/yootheme/cache/63/Before%20After%20Shot%20Sandblasting-631ba879.jpeg',
-    icon: '🔥',
+    icon: 'fire',
   },
   {
-    slug: 'steel-container-blasting',
-    title: 'Steel & Container Blasting',
-    shortDesc: 'Strip rust, old coatings and corrosion from shipping containers, structural steel, gates and railings.',
-    fullDesc: `Strip rust, old coatings and corrosion from shipping containers, structural steel, gates and railings. We prepare metal surfaces for protective finishes that last for years.`,
-    longDesc: `Steel surfaces are constantly under attack from rust, corrosion, and coating breakdown. Whether you have a shipping container that needs refurbishing, structural steelwork requiring maintenance, or decorative ironwork that needs restoring, our steel blasting service provides the thorough surface preparation needed for protective coatings to perform as intended.
+    slug: 'industrial-floor-preparation',
+    title: 'Industrial Floor Preparation',
+    shortDesc: 'Prepare warehouse, factory and industrial floors for heavy-duty coatings, line markings and specialist industrial floor systems.',
+    fullDesc: `Prepare warehouse, factory and industrial floors for heavy-duty coatings, line markings and specialist industrial floor systems. Our shot blasting delivers the surface profile and cleanliness required for coatings to perform under heavy traffic and forklift use.`,
+    longDesc: `Industrial floors are subject to heavy traffic, forklift operations, chemical spills and constant wear. When floor coatings or line markings fail, they need to be stripped back and the substrate properly prepared before any new system can be applied. Our industrial floor preparation service uses shot blasting to deliver the surface profile and cleanliness required for heavy-duty floor coatings to bond correctly and withstand the demands of an industrial environment.
 
-We use abrasive blasting to achieve the surface cleanliness and profile specified by coating manufacturers — typically Sa 2.5 or Sa 3 to ISO 8501-1. This ensures that primers and topcoats bond correctly and provide the maximum protection against future corrosion. Our team can work on-site or at our facility, depending on the nature and scale of the project.
+We work across warehousing, manufacturing, food production, logistics, automotive and retail distribution sectors. Our self-propelled shot blasting machines can cover large floor areas quickly and efficiently, with integrated dust collection systems that keep the working environment clean and allow operations to continue in adjacent areas.
 
-From agricultural equipment and industrial plant to ornamental gates and heritage railings, we have the experience and equipment to handle steel blasting projects of all sizes. We work efficiently to minimise the time between blasting and coating application, reducing the risk of flash rusting.`,
+We assess your floor condition, identify any existing contamination or failed coatings, and recommend the appropriate surface profile for your chosen floor system. We provide a clear programme of works designed to minimise operational disruption and get your floor ready for coating as quickly as possible.`,
     benefits: [
-      'Achieves Sa 2.5 / Sa 3 surface cleanliness',
-      'Removes rust, old coatings and mill scale',
-      'On-site or facility-based work available',
-      'Prepares surface for maximum coating adhesion',
-      'Works on containers, structural steel, gates, railings',
+      'Delivers precise surface profile for heavy-duty floor coatings',
+      'Removes failed coatings, contamination and surface laitance',
+      'Large-area capability with self-propelled machines',
+      'Integrated dust collection — operations can continue nearby',
+      'Experience across warehousing, manufacturing and logistics',
     ],
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/steel-blasting-Yr5JYcHiAMDvCSqFgNdoqT.webp',
-    icon: '⚙️',
+    image: 'https://premierblasting.co.uk/media/yootheme/cache/ea/Very%20Large%20Building%20SB%20Whole%20After%201-eaf6c05e.jpeg',
+    icon: 'industrial',
   },
 ];
 
 export const TESTIMONIALS = [
-  {
-    name: 'David & Claire H.',
-    role: 'Period Property Owners, Cotswolds',
-    text: '"Premier Blasting stripped 6 oak beams in our 1840s farmhouse in just one day. They removed 4 layers of old paint without a single gouge. The cleanup was immaculate — couldn\'t believe they\'d been blasting indoors."',
-    rating: 5,
-  },
   {
     name: 'Sarah M.',
     role: 'Facilities Manager, Birmingham',
@@ -171,44 +165,50 @@ export const TESTIMONIALS = [
   },
   {
     name: 'James T.',
-    role: 'Renovation Contractor, Yorkshire',
-    text: '"I\'ve used Premier Blasting on three projects now — staircase stripping, brick cleaning and floor prep. Consistent quality every time. They\'re my go-to recommendation for any blasting work."',
+    role: 'Flooring Contractor, Yorkshire',
+    text: '"I\'ve used Premier Blasting on multiple floor preparation contracts. Consistent surface profiles every time, clean operation, and they always work around our programme. My go-to shot blasting subcontractor."',
+    rating: 5,
+  },
+  {
+    name: 'David R.',
+    role: 'Operations Manager, Logistics Company',
+    text: '"Had our entire warehouse floor shot blasted and recoated. Premier Blasting completed the prep work over a weekend to minimise disruption. Excellent surface profile, the coating has been flawless for two years."',
     rating: 5,
   },
 ];
 
 export const FAQS = [
   {
-    q: "What's the difference between soda blasting and sandblasting?",
-    a: "Soda blasting uses sodium bicarbonate (baking soda) as the abrasive media and is gentler — ideal for delicate surfaces like timber, intricate woodwork, and softer stone. Sandblasting uses harder abrasive media and is more aggressive, making it better suited to heavy-duty applications like steel preparation, thick paint removal from masonry, and floor preparation. We assess each project individually and recommend the most appropriate method for your specific surface and desired outcome.",
+    q: 'What is shot blasting and how does it work?',
+    a: 'Shot blasting is a surface preparation process that uses a high-speed rotating wheel to propel steel shot or abrasive media at a surface at high velocity. The impact removes rust, old coatings, mill scale, laitance and contamination, while simultaneously creating a surface profile (anchor pattern) that allows new coatings to bond correctly. It is the most effective and efficient method for preparing large floor areas and steel surfaces.',
   },
   {
-    q: "Will blasting damage my oak beams or original timber?",
-    a: "No — when carried out correctly by experienced technicians, blasting is one of the safest methods for stripping timber. We use precision micro-blasting with carefully controlled pressure and appropriate media to work with the grain of the wood, not against it. We have restored hundreds of period timber features without causing damage. We always carry out a test patch on an inconspicuous area before commencing full works.",
+    q: 'What surface profiles can you achieve on concrete floors?',
+    a: 'We can achieve CSP (Concrete Surface Profile) ratings from CSP 1 (light brush blast) through to CSP 9 (heavy scarification) depending on the coating system being applied. Most epoxy and resin floor coatings require a CSP 3–5 profile. We will discuss the requirements of your specific coating system and set our machines accordingly to deliver the correct profile.',
   },
   {
-    q: "How much mess will there be?",
-    a: "We take mess very seriously and use comprehensive dust containment systems on all indoor projects. This includes sealing off the work area with plastic sheeting, using negative pressure extraction equipment, and conducting a thorough cleanup after every job. For outdoor projects, we contain the blast media and debris using appropriate barriers. We leave your property spotless — this is a commitment we make on every single project.",
+    q: 'How much dust and disruption will shot blasting cause?',
+    a: 'Our shot blasting machines use integrated dust collection systems that capture the vast majority of dust and spent media at source. This means shot blasting is a relatively clean process compared to other surface preparation methods. For floor blasting, we can typically work in one area of a building while operations continue in adjacent areas. We always carry out a thorough cleanup after every job.',
   },
   {
-    q: "Do you work on commercial properties as well as homes?",
-    a: "Yes — we work across both residential and commercial sectors. Our commercial services include floor preparation for industrial and retail premises, fire damage restoration for warehouses and offices, steel and container blasting for industrial clients, and exterior masonry cleaning for commercial buildings. We are fully insured for commercial work and experienced in working within operational environments.",
+    q: 'Do you work on both new and existing structures?',
+    a: 'Yes — we work on both new build and existing structures. For new steel fabrications, we blast before first coat application to remove mill scale and ensure the primer bonds correctly. For existing structures, we blast to remove failed coatings, rust and contamination before maintenance recoating. For floors, we prepare both new concrete slabs and existing floors being recoated.',
   },
   {
-    q: "How long does a typical project take?",
-    a: "Project duration varies significantly depending on the scope of work. A typical oak beam restoration in a domestic property takes one to two days. Staircase stripping usually takes one day. Larger commercial projects such as floor preparation or exterior masonry cleaning may take several days. We provide a clear timeline as part of our no-obligation quote so you know exactly what to expect before we start.",
+    q: 'What size projects do you work on?',
+    a: 'We work on projects of all sizes — from a single container or small floor area to large industrial complexes covering thousands of square metres. We have a range of equipment to suit different project scales, and we will always recommend the most appropriate approach for your specific requirements and programme.',
   },
   {
-    q: "Are you fully insured?",
-    a: "Yes — Premier Blasting carries comprehensive public liability insurance and employer's liability insurance. We are happy to provide copies of our insurance certificates on request. All our technicians are trained and experienced, and we conduct thorough risk assessments before commencing any project.",
+    q: 'Are you fully insured?',
+    a: 'Yes — Premier Blasting carries comprehensive public liability insurance and employer\'s liability insurance. We are happy to provide copies of our insurance certificates on request. All our technicians are trained and experienced, and we conduct thorough risk assessments before commencing any project.',
   },
   {
-    q: "Do you cover my area?",
-    a: "We cover all UK regions. While we are based in the Midlands, we regularly travel throughout England, Wales, and Scotland for the right project. Travel costs may apply for projects outside our immediate area, which will be clearly stated in your quote. Contact us with your location and we will confirm availability.",
+    q: 'Do you cover my area?',
+    a: 'We cover all UK regions. While we are based in the Midlands, we regularly travel throughout England, Wales and Scotland for the right project. Travel costs may apply for projects outside our immediate area, which will be clearly stated in your quote. Contact us with your location and we will confirm availability.',
   },
   {
-    q: "How do I get a quote?",
-    a: "Simply fill in our online quote form with details of your project — the surface type, its condition, and what you hope to achieve. We will respond within 24 hours with an initial estimate. For larger projects, we may arrange a free on-site assessment to provide a precise fixed-price quote. There is no obligation and no hard sell.",
+    q: 'How do I get a quote?',
+    a: 'Simply fill in our online quote form with details of your project — the surface type, approximate area or quantity, and what you are preparing for. We will respond within 24 hours with an initial estimate. For larger projects, we may arrange a free site visit to assess the surface condition and provide a precise fixed-price quote. There is no obligation and no hard sell.',
   },
 ];
 
@@ -220,57 +220,57 @@ export const PROCESS_STEPS = [
   },
   {
     number: '02',
-    title: 'On-Site Assessment',
-    desc: 'For larger projects, we\'ll visit your property to assess the surfaces, discuss the best blasting method (soda or sand), and confirm final pricing with no hidden costs.',
+    title: 'Site Assessment',
+    desc: 'For larger projects, we\'ll visit your site to assess the surface condition, confirm the required surface profile, and provide a precise fixed-price quote with no hidden costs.',
   },
   {
     number: '03',
-    title: 'Precision Blasting',
-    desc: 'Our fully insured team arrives with specialist equipment, protects surrounding areas, and carefully restores your surfaces using the technique best suited to the material.',
+    title: 'Shot Blasting',
+    desc: 'Our fully insured team arrives with specialist equipment, sets up dust containment, and carries out the shot blasting to the specified surface profile — efficiently and on programme.',
   },
   {
     number: '04',
-    title: 'Final Inspection & Handover',
-    desc: 'We don\'t just blast and leave. Every project ends with a comprehensive cleanup — we remove all debris and dust, leaving your space spotless and ready to enjoy.',
+    title: 'Inspection & Handover',
+    desc: 'We carry out a thorough cleanup after every job, removing all spent media and debris. We then inspect the surface with you before handover, ensuring it meets specification.',
   },
 ];
 
 export const STATS = [
   { value: '4.9★', label: 'Google Rating' },
-  { value: '347', label: 'Projects Completed' },
+  { value: '500+', label: 'Projects Completed' },
   { value: '15+', label: 'Years Experience' },
   { value: '100%', label: 'Cleanup Guarantee' },
 ];
 
 export const PORTFOLIO_ITEMS = [
   {
-    title: 'Building Exterior Restoration',
-    desc: 'Revealing the natural beauty of aged stonework on a historic property.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/ea/Very%20Large%20Building%20SB%20Whole%20After%201-eaf6c05e.jpeg',
+    title: 'Warehouse Floor Preparation',
+    desc: 'Shot blasting a 5,000m² warehouse floor to CSP 4 for epoxy coating.',
+    image: 'https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png',
   },
   {
-    title: 'Brick & Stone Cleaning',
-    desc: 'Restoring the facade of a commercial building to its original glory.',
+    title: 'Commercial Building Facade',
+    desc: 'Restoring a commercial building exterior to its original brickwork.',
     image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp',
   },
   {
-    title: 'Staircase & Banister Stripping',
-    desc: 'Gently stripping paint from an intricate wooden staircase.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/88/Great%20Oak%20Beams%20Before%20And%20After-881771f9.png',
-  },
-  {
-    title: 'Barn Restoration',
-    desc: 'Bringing new life to an old barn\'s timber and brickwork.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/fd/Sandblasting%20Barn%20Before%20And%20After-fdec7738.png',
-  },
-  {
-    title: 'Industrial Steel Blasting',
-    desc: 'Preparing metal structures for protective coatings.',
+    title: 'Structural Steel Preparation',
+    desc: 'Blasting structural steel frames before protective coating application.',
     image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/steel-blasting-Yr5JYcHiAMDvCSqFgNdoqT.webp',
   },
   {
-    title: 'Historic Timber Restoration',
-    desc: 'Careful restoration of ancient oak beams, preserving heritage.',
-    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/oak-beams-hero-H3uAe9YKdEa2PC7k9MtJoe.webp',
+    title: 'Fire Damage Restoration',
+    desc: 'Removing smoke residue and char from a fire-damaged warehouse.',
+    image: 'https://premierblasting.co.uk/media/yootheme/cache/63/Before%20After%20Shot%20Sandblasting-631ba879.jpeg',
+  },
+  {
+    title: 'Container Fleet Blasting',
+    desc: 'Preparing a fleet of shipping containers for protective recoating.',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/hero-blasting-CxLgsCsnbayi3X8FFwT59C.webp',
+  },
+  {
+    title: 'Industrial Floor Recoat Prep',
+    desc: 'Stripping failed floor coating and preparing for heavy-duty recoat.',
+    image: 'https://premierblasting.co.uk/media/yootheme/cache/ea/Very%20Large%20Building%20SB%20Whole%20After%201-eaf6c05e.jpeg',
   },
 ];

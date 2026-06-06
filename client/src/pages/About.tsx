@@ -1,5 +1,6 @@
 /**
  * Premier Blasting — About Us Page
+ * 100% Shot Blasting Services focused
  */
 
 import { useEffect } from 'react';
@@ -27,12 +28,12 @@ export default function About() {
           <h1 className="section-heading text-4xl md:text-5xl text-white mb-4 max-w-2xl">About Premier Blasting</h1>
           <span className="accent-rule" />
           <p className="text-base max-w-xl mt-4" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif", lineHeight: '1.75' }}>
-            Specialist blasting technicians bringing beauty back to surfaces across the UK.
+            Specialist shot blasting contractors serving commercial, industrial and construction clients across the UK.
           </p>
         </div>
       </section>
 
-      {/* Story Section */}
+      {/* Story */}
       <section className="py-20 md:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -44,20 +45,20 @@ export default function About() {
               <span className="accent-rule" />
               <div className="space-y-4 mt-6">
                 <p className="text-base leading-relaxed" style={{ color: '#3d4f5a', fontFamily: "'Montserrat', sans-serif" }}>
-                  Whether it's the original oak beams in a country farmhouse, the Victorian brickwork of a city terrace, or the structural steel of a commercial building, there's beauty hidden beneath years of paint, grime and neglect. Our team of specialist blasting technicians brings that beauty back to life using cutting-edge micro-blasting technology that's precise enough for delicate timber yet powerful enough for industrial steel.
+                  Premier Blasting is a specialist shot blasting company with over 15 years of experience preparing surfaces for commercial, industrial and construction clients across the UK. We prepare floors, structural steel, masonry and industrial structures to the exact surface profiles required for coatings, linings and protective finishes to perform as specified.
                 </p>
                 <p className="text-base leading-relaxed" style={{ color: '#3d4f5a', fontFamily: "'Montserrat', sans-serif" }}>
-                  We're fully insured, obsessively thorough with cleanup, and committed to delivering premium results on every project — residential or commercial, large or small. Based in the UK and covering all regions, we've built our reputation on doing what we say we'll do: transforming tired surfaces into stunning features, leaving your property cleaner than we found it, and treating every client's home or business with the respect it deserves.
+                  We operate a fleet of purpose-built shot blasting machines — from compact units for confined spaces to large self-propelled models capable of covering thousands of square metres. Every machine is fitted with integrated dust collection to keep your site clean and operations running.
                 </p>
                 <p className="text-base leading-relaxed" style={{ color: '#3d4f5a', fontFamily: "'Montserrat', sans-serif" }}>
-                  That's why homeowners and commercial clients across the country trust Premier Blasting with their most important restoration projects.
+                  We're fully insured, committed to clean working practices, and focused on delivering the right surface profile, on programme, every time. That's why flooring contractors, facilities managers, construction companies and industrial clients across the UK trust Premier Blasting with their surface preparation requirements.
                 </p>
               </div>
             </div>
             <div>
               <img
                 src="https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/hero-blasting-CxLgsCsnbayi3X8FFwT59C.webp"
-                alt="Premier Blasting technician at work"
+                alt="Premier Blasting shot blasting operation"
                 className="w-full h-80 object-cover rounded-sm shadow-lg"
                 loading="lazy"
               />
@@ -85,17 +86,15 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="text-center mb-14">
             <div className="section-label mb-3">Our Values</div>
-            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>
-              What Sets Us Apart
-            </h2>
+            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>What Sets Us Apart</h2>
             <span className="accent-rule-center" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: <Award size={24} />, title: 'Expertise', desc: 'Over 15 years of specialist blasting experience across residential and commercial sectors.' },
+              { icon: <Award size={24} />, title: 'Specialist Expertise', desc: 'Over 15 years of dedicated shot blasting experience across industrial, commercial and construction sectors.' },
               { icon: <Shield size={24} />, title: 'Fully Insured', desc: 'Comprehensive public liability and employer\'s liability insurance on every project.' },
-              { icon: <Star size={24} />, title: '4.9★ Rated', desc: '16 five-star Google reviews from homeowners and commercial clients across the UK.' },
-              { icon: <CheckCircle size={24} />, title: 'Cleanup Guarantee', desc: 'We leave your property spotless. Comprehensive cleanup is included on every job.' },
+              { icon: <Star size={24} />, title: '4.9★ Rated', desc: '16 five-star Google reviews from clients across the UK — consistent quality, every time.' },
+              { icon: <CheckCircle size={24} />, title: 'Clean Operation', desc: 'Integrated dust collection on all machines. We leave your site clean and ready for the next trade.' },
             ].map((item) => (
               <div key={item.title} className="text-center p-8 bg-white rounded-sm shadow-sm">
                 <div className="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-5" style={{ backgroundColor: '#26495c', color: '#d4a843' }}>
@@ -114,18 +113,14 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="text-center mb-14">
             <div className="section-label mb-3">Client Reviews</div>
-            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>
-              What Our Clients Say
-            </h2>
+            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>What Our Clients Say</h2>
             <span className="accent-rule-center" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {TESTIMONIALS.map((t) => (
               <div key={t.name} className="testimonial-card">
                 <div className="flex gap-1 mb-4">
-                  {[...Array(t.rating)].map((_, i) => (
-                    <Star key={i} size={16} fill="#d4a843" style={{ color: '#d4a843' }} />
-                  ))}
+                  {[...Array(t.rating)].map((_, i) => <Star key={i} size={16} fill="#d4a843" style={{ color: '#d4a843' }} />)}
                 </div>
                 <p className="text-sm leading-relaxed mb-5 italic" style={{ color: '#3d4f5a', fontFamily: "'Montserrat', sans-serif" }}>{t.text}</p>
                 <div>
@@ -143,7 +138,7 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 md:px-8 text-center">
           <h2 className="section-heading text-2xl md:text-3xl text-white mb-4">Ready to Work With Us?</h2>
           <p className="text-base mb-8" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif" }}>
-            Get a free, no-obligation quote for your project today.
+            Get a free, no-obligation quote for your shot blasting project today.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link href="/get-a-quote" className="btn-primary">Get Your Free Quote</Link>

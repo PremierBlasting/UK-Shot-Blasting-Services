@@ -1,5 +1,6 @@
 /**
  * Premier Blasting — Our Work / Portfolio Page
+ * 100% Shot Blasting Services focused
  */
 
 import { useEffect } from 'react';
@@ -9,19 +10,19 @@ import { PORTFOLIO_ITEMS, SITE } from '@/lib/siteData';
 const EXTENDED_PORTFOLIO = [
   ...PORTFOLIO_ITEMS,
   {
-    title: 'Victorian Terrace Restoration',
-    desc: 'Removing decades of pollution from a Victorian terrace facade.',
+    title: 'Brick Facade Cleaning',
+    desc: 'Removing decades of pollution from a commercial building exterior.',
     image: 'https://premierblasting.co.uk/media/yootheme/cache/63/Before%20After%20Shot%20Sandblasting-631ba879.jpeg',
   },
   {
-    title: 'Commercial Floor Prep',
-    desc: 'Shot blasting a warehouse floor for epoxy coating application.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png',
+    title: 'Steel Frame Preparation',
+    desc: 'Blasting steel frames before protective coating application.',
+    image: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/about-team-QHFckZW4wgPzvcqhb3PFyK.webp',
   },
   {
-    title: 'Farmhouse Beam Restoration',
-    desc: 'Revealing original oak grain in a 17th century farmhouse.',
-    image: 'https://premierblasting.co.uk/media/yootheme/cache/88/Great%20Oak%20Beams%20Before%20And%20After-881771f9.png',
+    title: 'Factory Floor Recoat Prep',
+    desc: 'Stripping failed coating and preparing for heavy-duty recoat.',
+    image: 'https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png',
   },
 ];
 
@@ -34,10 +35,10 @@ export default function OurWork() {
       <section className="py-20 md:py-28" style={{ backgroundColor: '#26495c' }}>
         <div className="max-w-7xl mx-auto px-4 md:px-8 text-center">
           <div className="section-label mb-3">Portfolio</div>
-          <h1 className="section-heading text-4xl md:text-5xl text-white mb-4">Our Work: Transformations You Can See</h1>
+          <h1 className="section-heading text-4xl md:text-5xl text-white mb-4">Our Work</h1>
           <span className="accent-rule-center" />
           <p className="text-base max-w-2xl mx-auto mt-4" style={{ color: '#c8dde6', fontFamily: "'Montserrat', sans-serif" }}>
-            Visual proof of our precision and passion. Every project is a testament to the skill and care our team brings to each surface.
+            A selection of recent shot blasting projects across the UK — floors, steel, masonry and industrial structures.
           </p>
         </div>
       </section>
@@ -47,9 +48,7 @@ export default function OurWork() {
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="text-center mb-14">
             <div className="section-label mb-3">Before &amp; After</div>
-            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>
-              See the Difference
-            </h2>
+            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>See the Difference</h2>
             <span className="accent-rule-center" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
@@ -57,12 +56,12 @@ export default function OurWork() {
               {
                 before: 'https://premierblasting.co.uk/media/yootheme/cache/63/Before%20After%20Shot%20Sandblasting-631ba879.jpeg',
                 after: 'https://premierblasting.co.uk/media/yootheme/cache/ea/Very%20Large%20Building%20SB%20Whole%20After%201-eaf6c05e.jpeg',
-                title: 'Building Exterior Restoration',
+                title: 'Commercial Building Facade',
               },
               {
-                before: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/oak-beams-hero-H3uAe9YKdEa2PC7k9MtJoe.webp',
-                after: 'https://premierblasting.co.uk/media/yootheme/cache/fd/Sandblasting%20Barn%20Before%20And%20After-fdec7738.png',
-                title: 'Oak Beam Restoration',
+                before: 'https://d2xsxph8kpxj0f.cloudfront.net/310519663300283832/9Y6SqYbPqtWCvT59ANPCe9/brick-restoration-m7nq3WTWMwMcxFmCAVNR6o.webp',
+                after: 'https://premierblasting.co.uk/media/yootheme/cache/dc/Sand%20Blasting%20Near%20Me%20After-dc8bddc2.png',
+                title: 'Industrial Floor Preparation',
               },
             ].map((item) => (
               <div key={item.title} className="rounded-sm overflow-hidden shadow-lg">
@@ -86,9 +85,7 @@ export default function OurWork() {
           {/* Gallery Grid */}
           <div className="text-center mb-10">
             <div className="section-label mb-3">Project Gallery</div>
-            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>
-              More of Our Work
-            </h2>
+            <h2 className="section-heading text-3xl md:text-4xl mb-4" style={{ color: '#1a3341' }}>More Recent Projects</h2>
             <span className="accent-rule-center" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -108,9 +105,9 @@ export default function OurWork() {
       {/* CTA */}
       <section className="py-16" style={{ backgroundColor: '#1a3341' }}>
         <div className="max-w-7xl mx-auto px-4 md:px-8 text-center">
-          <h2 className="section-heading text-2xl md:text-3xl text-white mb-4">Ready to Transform Your Property?</h2>
+          <h2 className="section-heading text-2xl md:text-3xl text-white mb-4">Ready to Get Your Project Started?</h2>
           <p className="text-base mb-8" style={{ color: '#9bb3bf', fontFamily: "'Montserrat', sans-serif" }}>
-            Get a free, no-obligation quote for your project today.
+            Get a free, no-obligation quote for your shot blasting project today.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link href="/get-a-quote" className="btn-primary">Get Your Free Quote</Link>

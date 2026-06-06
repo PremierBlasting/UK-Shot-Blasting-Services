@@ -29,8 +29,8 @@ export default function Header() {
     <>
       {/* Announcement Bar */}
       <div className="w-full py-2 text-center text-xs font-medium text-white" style={{ backgroundColor: '#26495c' }}>
-        <span className="text-yellow-400 mr-1">★</span>
-        4.9 Rated on Google | Get Your Free, No-Obligation Quote Today!
+        <p><span className="text-yellow-400 mr-1">★</span>
+        4.9 Rated on Google | Specialist Shot Blasting Services — Get Your Free Quote Today!</p>
       </div>
 
       {/* Main Header */}

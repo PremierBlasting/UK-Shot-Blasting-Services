@@ -24,7 +24,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm leading-relaxed mb-6" style={{ color: '#9bb3bf', fontFamily: "'Montserrat', sans-serif" }}>
-              Restore oak beams, brick, stone &amp; steel to their original beauty. Premier Blasting uses micro-blasting technology for precise paint, varnish &amp; coating removal across the UK.
+              Specialist shot blasting services for industrial floors, structural steel, brick masonry, containers and fire-damaged structures — across the UK.
             </p>
             <div className="flex items-center gap-3">
               <a href={SITE.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook"
